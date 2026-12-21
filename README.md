@@ -8,20 +8,20 @@ A free desktop app for arranging card images and exporting print-ready PDFs on *
 
 **No ads. No subscriptions. No telemetry. Every feature is available without donating.**
 
-## Download version 1.0.22
+## Download version 1.0.23
 
 | Your computer | Download |
 | --- | --- |
-| Mac with Apple Silicon (M-series) | [Download for Mac](https://github.com/HypesMarket/Hypes_Market-Proxy-Print-Creator/releases/download/v1.0.22/Hypes_Market-1.0.22-mac-arm64.zip) |
-| Windows 11, x64 | [Download for Windows](https://github.com/HypesMarket/Hypes_Market-Proxy-Print-Creator/releases/download/v1.0.22/Hypes_Market-1.0.22-win-x64.zip) |
+| Mac with Apple Silicon (M-series) | [Download for Mac](https://github.com/HypesMarket/Hypes_Market-Proxy-Print-Creator/releases/download/v1.0.23/Hypes_Market-1.0.23-mac-arm64.zip) |
+| Windows 11, x64 | [Download for Windows](https://github.com/HypesMarket/Hypes_Market-Proxy-Print-Creator/releases/download/v1.0.23/Hypes_Market-1.0.23-win-x64.zip) |
 
 [Latest release](https://github.com/HypesMarket/Hypes_Market-Proxy-Print-Creator/releases/latest) · [Installation guide](INSTALLATION.md) · [What's changed](CHANGELOG.md)
 
 No developer tools needed. Intel Macs are unsupported. The Mac app is ad-hoc signed and not notarized; Windows builds are unsigned portable ZIPs. Choose the named app ZIP. GitHub's automatic **Source code** archives contain documentation, not the app.
 
-## New in version 1.0.22
+## New in version 1.0.23
 
-**Recent Images** now shows an enlarged preview when you hover over a thumbnail. Move your pointer away to close it. Since v1.0.20, this panel remembers the original file locations for images you add to the sheet. Version 1.0.21 added thumbnails beside those locations.
+Generated bleed preserves fine artwork detail in card previews and exported PDFs. Older previews rebuild from the original images. If the graphics engine supplies a smaller drawing area than requested, the app retries and reports an error if it still cannot render at the requested size.
 
 ## Features
 
@@ -69,9 +69,9 @@ Support development: [**Buy Me a Coffee**](https://buymeacoffee.com/hypesmarket)
 
 ## Release and rights
 
-This repository provides official downloads and documentation. [SHA256SUMS.txt](SHA256SUMS.txt) lists v1.0.22 app checksums. Updates are manual.
+This repository provides official downloads and documentation. [SHA256SUMS.txt](SHA256SUMS.txt) lists v1.0.23 app checksums. Updates are manual.
 
-The hover preview was checked on Mac. The Windows package was inspected. Windows 11 runtime testing is pending for v1.0.22.
+A 1400 DPI PDF with 1 mm of generated bleed was verified on Apple Silicon. The Windows ZIP was inspected. The intermittent startup issue still needs a Windows 11 runtime check.
 
 Hypes_Market uses MIT licensing; adapted code and dependencies retain their own rights and licenses. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Software licensing does not grant artwork rights; use artwork you have permission to reproduce.
 

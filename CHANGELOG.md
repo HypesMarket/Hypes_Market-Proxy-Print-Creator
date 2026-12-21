@@ -1,3 +1,10 @@
+## [1.0.23] - 2026-12-21
+
+### Fixed
+
+- Preserve fine artwork detail when generating bleed in card previews and exported PDFs. Rebuild older previews from the original images.
+- Retry the graphics allocation when it returns a smaller drawing area than requested, and report an error if the retry cannot render at the requested size.
+
 ## [1.0.22] - 2026-11-14
 
 ### Added
