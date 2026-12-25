@@ -1,3 +1,15 @@
+## [1.0.24] - 2026-12-25
+
+### Added
+
+- Open **About → Open Source Licenses** to read or search the bundled credits and license texts offline.
+- Updated credits for the original application, interface, image and PDF tools, and runtime libraries. Desktop builds now regenerate and include the notices automatically.
+
+### Fixed
+
+- Clear Cards now discards pending image work from the old sheet and keeps the preview at the display's pixel density. Large batches use fewer simultaneous renders to reduce graphics memory use.
+- Swap Orientation turns the cards and cutting guides 90° in the preview and PDF. The grid adjusts to fit the paper. Use Rotate paper beside Page size to turn the sheet separately.
+
 ## [1.0.23] - 2026-12-21
 
 ### Fixed

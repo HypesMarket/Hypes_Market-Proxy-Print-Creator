@@ -8,20 +8,22 @@ A free desktop app for arranging card images and exporting print-ready PDFs on *
 
 **No ads. No subscriptions. No telemetry. Every feature is available without donating.**
 
-## Download version 1.0.23
+## Download version 1.0.24
 
 | Your computer | Download |
 | --- | --- |
-| Mac with Apple Silicon (M-series) | [Download for Mac](https://github.com/HypesMarket/Hypes_Market-Proxy-Print-Creator/releases/download/v1.0.23/Hypes_Market-1.0.23-mac-arm64.zip) |
-| Windows 11, x64 | [Download for Windows](https://github.com/HypesMarket/Hypes_Market-Proxy-Print-Creator/releases/download/v1.0.23/Hypes_Market-1.0.23-win-x64.zip) |
+| Mac with Apple Silicon (M-series) | [Download for Mac](https://github.com/HypesMarket/Hypes_Market-Proxy-Print-Creator/releases/download/v1.0.24/Hypes_Market-1.0.24-mac-arm64.zip) |
+| Windows 11, x64 | [Download for Windows](https://github.com/HypesMarket/Hypes_Market-Proxy-Print-Creator/releases/download/v1.0.24/Hypes_Market-1.0.24-win-x64.zip) |
 
 [Latest release](https://github.com/HypesMarket/Hypes_Market-Proxy-Print-Creator/releases/latest) · [Installation guide](INSTALLATION.md) · [What's changed](CHANGELOG.md)
 
 No developer tools needed. Intel Macs are unsupported. The Mac app is ad-hoc signed and not notarized; Windows builds are unsigned portable ZIPs. Choose the named app ZIP. GitHub's automatic **Source code** archives contain documentation, not the app.
 
-## New in version 1.0.23
+## New in version 1.0.24
 
-Generated bleed preserves fine artwork detail in card previews and exported PDFs. Older previews rebuild from the original images. If the graphics engine supplies a smaller drawing area than requested, the app retries and reports an error if it still cannot render at the requested size.
+- **Clear Cards** cancels pending work from the old sheet. The preview keeps the display’s pixel density, and large batches use fewer simultaneous renders to reduce memory use.
+- **Swap Orientation** rotates the cards and guides together. Use **Rotate paper** beside Page size to turn the sheet separately.
+- **About → Open Source Licenses** lets you read and search the updated credits and license texts offline.
 
 ## Features
 
@@ -69,9 +71,9 @@ Support development: [**Buy Me a Coffee**](https://buymeacoffee.com/hypesmarket)
 
 ## Release and rights
 
-This repository provides official downloads and documentation. [SHA256SUMS.txt](SHA256SUMS.txt) lists v1.0.23 app checksums. Updates are manual.
+This repository provides official downloads and documentation. [SHA256SUMS.txt](SHA256SUMS.txt) lists v1.0.24 app checksums. Updates are manual.
 
-A 1400 DPI PDF with 1 mm of generated bleed was verified on Apple Silicon. The Windows ZIP was inspected. The intermittent startup issue still needs a Windows 11 runtime check.
+Both archives were checked for version, file integrity and license notices. The Windows build still needs a Windows 11 check for the intermittent blur after startup or Clear Cards.
 
 Hypes_Market uses MIT licensing; adapted code and dependencies retain their own rights and licenses. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Software licensing does not grant artwork rights; use artwork you have permission to reproduce.
 

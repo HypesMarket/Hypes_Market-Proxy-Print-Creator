@@ -1,16 +1,16 @@
-# Install Hypes_Market Proxy Print Creator 1.0.23
+# Install Hypes_Market Proxy Print Creator 1.0.24
 
 Download the app for your computer. No Node.js, developer tools, account, or subscription is required.
 
-- [Apple Silicon Mac ZIP](https://github.com/HypesMarket/Hypes_Market-Proxy-Print-Creator/releases/download/v1.0.23/Hypes_Market-1.0.23-mac-arm64.zip)
-- [Windows 11 x64 ZIP](https://github.com/HypesMarket/Hypes_Market-Proxy-Print-Creator/releases/download/v1.0.23/Hypes_Market-1.0.23-win-x64.zip)
+- [Apple Silicon Mac ZIP](https://github.com/HypesMarket/Hypes_Market-Proxy-Print-Creator/releases/download/v1.0.24/Hypes_Market-1.0.24-mac-arm64.zip)
+- [Windows 11 x64 ZIP](https://github.com/HypesMarket/Hypes_Market-Proxy-Print-Creator/releases/download/v1.0.24/Hypes_Market-1.0.24-win-x64.zip)
 - [Latest release and all files](https://github.com/HypesMarket/Hypes_Market-Proxy-Print-Creator/releases/latest)
 
 Choose the named Mac or Windows ZIP. GitHub's automatic **Source code** archives contain this repository's documentation, not the app.
 
 ## Mac with Apple Silicon
 
-1. Download `Hypes_Market-1.0.23-mac-arm64.zip`.
+1. Download `Hypes_Market-1.0.24-mac-arm64.zip`.
 2. Open the ZIP to extract `Hypes_Market.app`.
 3. Drag the app into Applications, then open it.
 
@@ -18,13 +18,13 @@ This build targets Apple Silicon (M-series) Macs. Intel Macs are not supported. 
 
 ## Windows 11 (x64)
 
-1. Download `Hypes_Market-1.0.23-win-x64.zip`.
+1. Download `Hypes_Market-1.0.24-win-x64.zip`.
 2. Right-click the ZIP and choose **Extract All**.
 3. Open the extracted folder and launch `Hypes_Market.exe`.
 
 Keep the EXE and all accompanying files and folders together. This is a portable ZIP, not a Windows installer. The build is unsigned, so Windows may display an unrecognized-app warning.
 
-The v1.0.23 Windows ZIP was inspected. The intermittent startup issue still needs a Windows 11 runtime check.
+The v1.0.24 Windows ZIP was inspected. The intermittent startup issue still needs a Windows 11 runtime check.
 
 ## Updating
 
@@ -86,6 +86,8 @@ Local uploads, editing, Test Image, the Guide, and PDF generation work without d
 ## Download verification and help
 
 [SHA256SUMS.txt](https://github.com/HypesMarket/Hypes_Market-Proxy-Print-Creator/blob/main/SHA256SUMS.txt) lists the current app ZIP checksums. Use checksums attached to the same release when verifying an older version.
+
+You can read the bundled credits and license texts offline in **About → Open Source Licenses**.
 
 Email [support@hypesmarket.com](mailto:support@hypesmarket.com) or [open an issue](https://github.com/HypesMarket/Hypes_Market-Proxy-Print-Creator/issues). Include your app version, operating system, and steps to reproduce the problem.
 
